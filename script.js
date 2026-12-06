@@ -3,7 +3,7 @@ var CONFIG = {
   name: "Liannah Isabelle",
   year: 2026, month: 12, day: 8,       // December 8, 2026
   hour: 11, minute: 0,                 // oras ng binyag (24h) - palitan mo
-  photos: ["pic/pic1.png", "pic/pic2.png"] // dalawang picture, ilagay sa same folder
+  photos: ["pic/pic1.jpg", "pic/pic2.jpg"] // dalawang picture, ilagay sa same folder
 };
 /* =============================== */
 (function(){
